@@ -1,5 +1,4 @@
 """
-Created on Wed Jul 26 18:12:43 2023
 // Imperial College London - Department of Chemistry - MBG
 @author: Ziyan Wu
 """
