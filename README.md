@@ -1,1 +1,1 @@
-# PhD-Automated-Strategy
+# Automated-Strategy
